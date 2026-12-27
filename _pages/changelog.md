@@ -10,6 +10,9 @@ include_in_header: true
 - DupeSnoop now finds duplicates whose artists are credited differently, as long as they have an artist in common. For example, "Desmond Dekker" matches "Desmond Dekker & The Aces", and "Toasters, The" matches "The Toasters". You may see some new duplicate groups.
 - Hidden groups are now remembered by their songs, so they stay hidden when duplicate matching improves. A hidden group still comes back if it gains a song, including one found by the new matching.
 - Song titles with "Live at", "Live in", or "Live from" now get the Live tag.
+- Added a filter bar to the top of the Library for switching between All Songs and Duplicates and choosing filters. With Deluxe Special Edition, filters now narrow down your duplicates instead of taking you out of the Duplicates view.
+- Added a Played option for sorting All Songs by play count.
+- Added Redeem Promo Code to Settings.
 
 ---
 
