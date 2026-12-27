@@ -3,6 +3,25 @@ layout: page
 title: What's New
 include_in_header: true
 ---
+## Version 2026.12.25
+### Changes
+- Added a new free theme, Data Dashboard, with its own layout for the Library, song details, and Queue. It works in light and dark mode, and it's now the default. If you've already picked a theme, you'll keep it.
+- DupeSnoop now finds duplicates with extra details in square brackets, like "Song (Mix) [Remastered]".
+- DupeSnoop now finds duplicates whose artists are credited differently, as long as they have an artist in common. For example, "Desmond Dekker" matches "Desmond Dekker & The Aces", and "Toasters, The" matches "The Toasters". You may see some new duplicate groups.
+- Hidden groups are now remembered by their songs, so they stay hidden when duplicate matching improves. A hidden group still comes back if it gains a song, including one found by the new matching.
+- Song titles with "Live at", "Live in", or "Live from" now get the Live tag.
+
+---
+
+### Bug Fixes
+- Removing a favorite no longer marks the song as disliked in Apple Music.
+- Favorite All and Unfavorite All no longer undo themselves right after you tap them.
+- Songs that aren't from Apple Music are no longer mistaken for each other when hiding groups or adding songs to the queue.
+- Songs with no recording code (ISRC) are no longer tagged as Exact matches of each other.
+- Exact tags are no longer left off when a request to Apple Music fails the first time. DupeSnoop now tries again.
+
+----
+
 ## Version 2026.02.28
 ### Changes
 - Added an alert when you reach the 50-track maximum in the queue. This prevents stalling situations that could cause issues. I'll likely make this a user-configurable option (100?).
